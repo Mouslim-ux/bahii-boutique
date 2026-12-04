@@ -3,448 +3,349 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#111111">
-<title>BAHII BOUTIQUE | أناقتك تبدأ هنا</title>
-<meta name="description" content="اكتشف أحدث الملابس والأطقم الرياضية من BAHII BOUTIQUE. تسوق الآن واطلب عبر واتساب.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>BAHII BOUTIQUE | Royal Collection</title>
+<meta name="description" content="BAHII BOUTIQUE - اكتشف الأناقة بأسلوب مختلف.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
-
-:root {
-  --black:#111111;
-  --dark:#191919;
-  --gold:#c5a46d;
-  --white:#fff;
-  --gray:#777;
-  --bg:#f7f7f5;
+:root{
+ --black:#080808;
+ --dark:#111;
+ --panel:#171717;
+ --gold:#c9a66b;
+ --cream:#eee8dc;
+ --gray:#999;
 }
-
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-  font-family:'Cairo',sans-serif;
-  background:var(--bg);
-  color:var(--black);
+ background:var(--black);color:var(--cream);
+ font-family:'Cairo',sans-serif;
 }
-button,input{font-family:inherit}
-button{cursor:pointer}
 a{text-decoration:none;color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+img{display:block;max-width:100%}
 .container{width:min(1200px,92%);margin:auto}
-
-/* Announcement */
+.gold{color:var(--gold)}
 .announcement{
-  background:var(--black);
-  color:white;
-  text-align:center;
-  padding:9px;
-  font-size:12px;
+ background:var(--gold);color:#111;
+ text-align:center;padding:8px;font-size:11px;
+ letter-spacing:1px;
 }
-
-/* Header */
 header{
-  background:white;
-  position:sticky;
-  top:0;
-  z-index:100;
-  box-shadow:0 2px 12px #00000008;
+ position:sticky;top:0;z-index:100;
+ background:#080808f5;
+ border-bottom:1px solid #ffffff15;
+ backdrop-filter:blur(15px);
 }
 .nav{
-  min-height:76px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
+ min-height:83px;display:flex;align-items:center;
+ justify-content:space-between;gap:15px;
 }
-.logo{
-  font-size:23px;
-  font-weight:900;
-  letter-spacing:1px;
+.brand{text-align:center;line-height:1.3}
+.brand strong{
+ display:block;font-size:23px;font-weight:800;
+ letter-spacing:2px;color:var(--gold);
 }
-.logo span{color:var(--gold)}
-.nav-links{
-  display:flex;
-  align-items:center;
-  gap:25px;
-  font-size:13px;
-  font-weight:700;
-}
+.brand small{font-size:9px;letter-spacing:5px;color:#eee}
+.nav-links{display:flex;gap:27px;font-size:12px}
+.nav-links a{transition:.3s}
 .nav-links a:hover{color:var(--gold)}
-.nav-actions{display:flex;gap:12px}
-.icon-btn{
-  border:1px solid #eee;
-  background:white;
-  padding:10px 13px;
-  border-radius:9px;
-  font-size:17px;
+.nav-buttons{display:flex;gap:9px}
+.nav-btn{
+ border:1px solid #333;background:transparent;
+ color:white;padding:9px 13px;border-radius:3px;
 }
+.nav-btn:hover{border-color:var(--gold);color:var(--gold)}
+.menu-toggle{display:none}
 
 /* Hero */
 .hero{
-  background:#171717;
-  color:white;
-  min-height:490px;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
+ min-height:610px;position:relative;
+ display:flex;align-items:center;
+ background:
+ linear-gradient(90deg,#08080805 0%,#080808bd 55%,#080808 100%),
+ url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1800&q=85') center 35%/cover;
 }
-.hero-inner{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:30px;
-  padding:50px 0;
-}
-.hero-content .small{
-  color:var(--gold);
-  letter-spacing:3px;
-  font-size:12px;
-  margin-bottom:18px;
+.hero-content{max-width:600px;padding:100px 0}
+.eyebrow{
+ color:var(--gold);font-size:11px;
+ letter-spacing:4px;margin-bottom:23px;
 }
 .hero h1{
-  font-size:clamp(35px,5vw,62px);
-  line-height:1.5;
-  font-weight:900;
+ font-size:clamp(42px,7vw,78px);
+ line-height:1.35;font-weight:900;
 }
 .hero h1 span{color:var(--gold)}
 .hero p{
-  color:#ccc;
-  line-height:2;
-  margin:15px 0 25px;
-  font-size:14px;
+ color:#c4c0b9;font-size:14px;
+ line-height:2.2;margin:20px 0 30px;max-width:460px;
 }
-.primary-btn{
-  background:var(--gold);
-  color:#111;
-  border:0;
-  padding:13px 27px;
-  font-weight:800;
-  border-radius:4px;
-  display:inline-block;
+.gold-btn{
+ display:inline-block;background:var(--gold);
+ color:#090909;padding:13px 29px;
+ font-size:12px;font-weight:800;
+ border:1px solid var(--gold);transition:.3s;
 }
-.primary-btn:hover{background:white}
-.hero-image img{
-  width:100%;
-  height:370px;
-  object-fit:cover;
-  border-radius:4px;
-  filter:brightness(.85);
+.gold-btn:hover{background:transparent;color:var(--gold)}
+.outline-btn{
+ display:inline-block;border:1px solid #777;
+ padding:12px 25px;font-size:12px;margin-right:10px;
+ transition:.3s;
+}
+.outline-btn:hover{border-color:var(--gold);color:var(--gold)}
+.hero-note{
+ position:absolute;bottom:28px;left:5%;
+ font-size:10px;color:#bbb;letter-spacing:2px;
 }
 
 /* Benefits */
 .benefits{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  background:white;
-  margin:28px auto;
-  padding:23px 10px;
-  border-radius:7px;
-  text-align:center;
-  gap:10px;
+ display:grid;grid-template-columns:repeat(3,1fr);
+ border-top:1px solid #292929;
+ border-bottom:1px solid #292929;
+ padding:26px 0;text-align:center;
 }
-.benefit strong{display:block;font-size:13px}
-.benefit small{color:var(--gray);font-size:11px}
+.benefit{border-left:1px solid #292929}
+.benefit:last-child{border:0}
+.benefit strong{display:block;font-size:13px;color:var(--gold)}
+.benefit small{font-size:10px;color:var(--gray)}
 
-/* Sections */
-.section{padding:48px 0}
-.section-title{text-align:center;margin-bottom:30px}
-.section-title span{
-  color:var(--gold);
-  font-size:11px;
-  letter-spacing:2px;
+/* Section */
+.section{padding:85px 0}
+.section-head{text-align:center;margin-bottom:38px}
+.section-head span{
+ font-size:10px;letter-spacing:4px;color:var(--gold)
 }
-.section-title h2{font-size:29px;font-weight:900}
-.section-title p{font-size:12px;color:var(--gray);margin-top:5px}
+.section-head h2{font-size:30px;margin:8px 0;font-weight:800}
+.section-head p{font-size:12px;color:var(--gray)}
+.line{
+ width:55px;height:1px;background:var(--gold);
+ margin:17px auto 0;
+}
 
 /* Categories */
 .categories{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px;
+ display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
 }
 .category{
-  position:relative;
-  height:190px;
-  overflow:hidden;
-  background:#222;
-  border-radius:5px;
-  cursor:pointer;
+ height:300px;position:relative;overflow:hidden;
+ border:1px solid #292929;cursor:pointer;
 }
 .category img{
-  width:100%;height:100%;
-  object-fit:cover;
-  opacity:.7;
-  transition:.4s;
+ width:100%;height:100%;object-fit:cover;
+ filter:brightness(.55);transition:.6s;
 }
-.category:hover img{transform:scale(1.07);opacity:.9}
-.category div{
-  position:absolute;
-  inset:0;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  color:white;
+.category:hover img{transform:scale(1.08);filter:brightness(.8)}
+.category-content{
+ position:absolute;inset:0;
+ display:flex;align-items:center;
+ justify-content:center;flex-direction:column;
 }
-.category h3{font-size:21px}
-.category small{color:#ddd}
+.category h3{font-size:23px}
+.category span{color:var(--gold);font-size:11px;margin-top:8px}
 
 /* Products */
 .toolbar{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  margin-bottom:22px;
-  flex-wrap:wrap;
+ display:flex;justify-content:space-between;
+ align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:25px;
 }
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 .filter{
-  border:1px solid #ddd;
-  background:white;
-  padding:8px 17px;
-  border-radius:3px;
-  font-size:12px;
+ background:transparent;color:#bbb;
+ border:1px solid #333;padding:8px 16px;font-size:11px;
 }
 .filter.active,.filter:hover{
-  background:#111;color:white;border-color:#111;
+ color:var(--gold);border-color:var(--gold);
 }
 .search{
-  border:1px solid #ddd;
-  padding:10px 13px;
-  border-radius:4px;
-  width:210px;
-  outline:none;
+ background:#151515;border:1px solid #333;
+ color:white;padding:10px 14px;outline:none;
+ width:230px;font-size:12px;
 }
+.search:focus{border-color:var(--gold)}
 .products{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:18px;
+ display:grid;grid-template-columns:repeat(4,1fr);gap:17px;
 }
 .product{
-  background:white;
-  border-radius:5px;
-  overflow:hidden;
-  transition:.25s;
-  position:relative;
+ background:#111;border:1px solid #242424;
+ transition:.3s;overflow:hidden;
 }
-.product:hover{transform:translateY(-4px);box-shadow:0 10px 25px #0000000d}
-.product-image{
-  position:relative;
-  height:260px;
-  background:#eee;
-  overflow:hidden;
+.product:hover{border-color:#8c7045;transform:translateY(-5px)}
+.product-img{height:270px;position:relative;overflow:hidden}
+.product-img img{
+ width:100%;height:100%;object-fit:cover;
+ transition:.5s;
 }
-.product-image img{
-  width:100%;height:100%;
-  object-fit:cover;
-  transition:.4s;
-}
-.product:hover .product-image img{transform:scale(1.04)}
+.product:hover .product-img img{transform:scale(1.06)}
 .tag{
-  position:absolute;
-  top:10px;right:10px;
-  background:var(--gold);
-  color:#111;
-  padding:4px 9px;
-  font-size:10px;
-  font-weight:800;
+ position:absolute;top:12px;right:12px;
+ background:var(--gold);color:#111;
+ padding:5px 10px;font-size:10px;
 }
-.product-info{padding:14px}
-.product-info h3{font-size:14px}
-.product-info p{font-size:11px;color:var(--gray);margin:5px 0}
-.price{font-weight:900;font-size:15px}
-.product-actions{
-  display:flex;
-  gap:7px;
-  margin-top:12px;
-}
+.product-info{padding:15px}
+.product-info h3{font-size:13px}
+.product-info p{font-size:10px;color:var(--gray);margin:5px 0 12px}
+.price{color:var(--gold);font-weight:800;font-size:14px}
+.product-actions{display:flex;gap:8px;margin-top:13px}
 .product-actions button{
-  flex:1;
-  padding:9px 5px;
-  border:0;
-  background:#111;
-  color:white;
-  font-size:11px;
-  border-radius:3px;
+ flex:1;padding:9px 4px;
+ background:var(--gold);color:#111;
+ border:1px solid var(--gold);font-size:10px;font-weight:700;
 }
 .product-actions button:last-child{
-  background:#eee;color:#111;
+ background:transparent;color:var(--cream);border-color:#444;
 }
-.product-actions button:hover{background:var(--gold);color:#111}
+.product-actions button:hover{background:white;color:#111}
 
-/* Promo */
-.promo{
-  background:#1b1b1b;
-  color:white;
-  text-align:center;
-  padding:45px 15px;
-  margin:25px 0;
+/* Editorial banner */
+.editorial{
+ min-height:360px;display:flex;align-items:center;
+ background:
+ linear-gradient(90deg,#0009,#000c),
+ url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=85') center/cover;
+ text-align:center;
 }
-.promo h2{font-size:29px}
-.promo p{color:#ccc;font-size:13px;margin:10px 0 20px}
+.editorial-content{width:100%;padding:70px 15px}
+.editorial h2{font-size:clamp(27px,5vw,45px)}
+.editorial p{color:#ccc;font-size:13px;margin:15px 0 25px}
 
 /* About */
 .about{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:35px;
-  align-items:center;
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:45px;align-items:center;
 }
-.about img{width:100%;height:300px;object-fit:cover}
-.about h2{font-size:28px;margin-bottom:12px}
-.about p{font-size:13px;color:#666;line-height:2.3}
+.about img{
+ width:100%;height:370px;object-fit:cover;
+ filter:brightness(.8);
+}
+.about h2{font-size:30px;margin:12px 0}
+.about p{font-size:13px;color:#aaa;line-height:2.4}
+.about-label{color:var(--gold);font-size:11px;letter-spacing:3px}
 
 /* Contact */
 .contact{
-  background:#eee;
-  text-align:center;
-  padding:45px 15px;
+ background:#111;border-top:1px solid #333;
+ text-align:center;padding:65px 15px;
 }
-.contact h2{font-size:25px}
-.contact p{color:#666;font-size:13px;margin:10px 0 20px}
+.contact h2{font-size:27px}
+.contact p{font-size:12px;color:#aaa;margin:13px 0 25px}
 
 /* Footer */
-footer{
-  background:#111;
-  color:white;
-  padding:40px 0 18px;
-}
+footer{background:#050505;padding:55px 0 20px}
 .footer-grid{
-  display:grid;
-  grid-template-columns:2fr 1fr 1fr;
-  gap:30px;
+ display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px;
 }
-footer h3{font-size:17px;margin-bottom:13px}
+footer h3{font-size:15px;color:var(--gold);margin-bottom:15px}
 footer p,footer a{
-  display:block;
-  color:#aaa;
-  font-size:12px;
-  line-height:2.5;
+ display:block;font-size:11px;color:#999;line-height:2.6;
 }
 footer a:hover{color:var(--gold)}
 .copyright{
-  text-align:center;
-  border-top:1px solid #333;
-  margin-top:30px;
-  padding-top:17px;
-  font-size:11px;
-  color:#999;
+ border-top:1px solid #222;margin-top:35px;
+ padding-top:20px;text-align:center;color:#666;font-size:10px;
 }
 
 /* Cart */
-.cart-panel{
-  position:fixed;
-  top:0;left:-420px;
-  width:min(390px,90%);
-  height:100%;
-  background:white;
-  z-index:300;
-  padding:20px;
-  transition:.3s;
-  box-shadow:0 0 30px #0002;
-  overflow-y:auto;
-}
-.cart-panel.open{left:0}
-.cart-head{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  border-bottom:1px solid #eee;
-  padding-bottom:15px;
-}
-.close{
-  border:0;background:none;font-size:25px;
-}
-.cart-item{
-  display:flex;
-  gap:12px;
-  padding:15px 0;
-  border-bottom:1px solid #eee;
-}
-.cart-item img{width:65px;height:75px;object-fit:cover}
-.cart-item h4{font-size:13px}
-.cart-item p{font-size:12px;color:#777}
-.cart-total{
-  display:flex;
-  justify-content:space-between;
-  margin:20px 0;
-  font-weight:900;
-}
-.checkout{
-  width:100%;
-  padding:14px;
-  background:#25a55b;
-  color:white;
-  border:0;
-  border-radius:4px;
-  font-weight:800;
-}
 .overlay{
-  position:fixed;
-  inset:0;
-  background:#0007;
-  z-index:200;
-  display:none;
+ display:none;position:fixed;inset:0;
+ background:#000b;z-index:200;
 }
 .overlay.show{display:block}
+.cart{
+ position:fixed;top:0;left:-430px;
+ width:min(400px,92%);height:100%;
+ background:#111;z-index:300;
+ padding:23px;transition:.35s;overflow:auto;
+ border-right:1px solid #444;
+}
+.cart.open{left:0}
+.cart-head{
+ display:flex;justify-content:space-between;
+ align-items:center;padding-bottom:18px;
+ border-bottom:1px solid #333;
+}
+.cart-head h3{font-size:18px}
+.close{
+ background:none;border:0;color:white;font-size:25px;
+}
+.cart-item{
+ display:flex;gap:13px;padding:15px 0;
+ border-bottom:1px solid #292929;
+}
+.cart-item img{width:65px;height:75px;object-fit:cover}
+.cart-item h4{font-size:12px}
+.cart-item p{font-size:11px;color:#aaa;margin-top:5px}
+.remove{
+ border:0;background:none;color:#c88;font-size:10px;margin-top:7px;
+}
+.cart-total{
+ display:flex;justify-content:space-between;
+ padding:20px 0;font-weight:800;
+}
+.cart-total span:last-child{color:var(--gold)}
+.checkout{
+ width:100%;background:var(--gold);color:#111;
+ border:0;padding:14px;font-weight:800;
+}
 
-/* Product Modal */
+/* Product modal */
 .modal{
-  display:none;
-  position:fixed;
-  inset:0;
-  background:#0009;
-  z-index:400;
-  align-items:center;
-  justify-content:center;
-  padding:15px;
+ display:none;position:fixed;inset:0;z-index:400;
+ background:#000d;align-items:center;justify-content:center;
+ padding:15px;
 }
 .modal.show{display:flex}
 .modal-box{
-  background:white;
-  width:min(450px,100%);
-  padding:20px;
-  border-radius:7px;
+ background:#151515;border:1px solid #6f5938;
+ padding:22px;width:min(440px,100%);max-height:90vh;overflow:auto;
 }
-.modal-box img{
-  width:100%;
-  height:230px;
-  object-fit:cover;
-}
-.modal-box h3{margin:12px 0}
+.modal-box img{width:100%;height:230px;object-fit:cover}
+.modal-box h3{margin:12px 0;font-size:17px}
+.modal-box p{color:var(--gold);font-size:14px}
+.modal-box label{display:block;font-size:12px;margin-top:13px}
 .modal-box select,.modal-box input{
-  width:100%;
-  padding:11px;
-  border:1px solid #ddd;
-  margin:8px 0;
-  border-radius:4px;
+ width:100%;padding:11px;background:#080808;
+ color:white;border:1px solid #444;margin-top:7px;
 }
-.modal-box .primary-btn{width:100%;margin-top:10px}
-
+.modal-box .gold-btn{width:100%;text-align:center;margin-top:15px}
 @media(max-width:800px){
-  .nav-links{display:none}
-  .hero-inner{grid-template-columns:1fr}
-  .hero-image img{height:260px}
-  .products{grid-template-columns:repeat(2,1fr);gap:10px}
-  .product-image{height:210px}
-  .categories{grid-template-columns:1fr 1fr}
-  .category{height:150px}
-  .about{grid-template-columns:1fr}
-  .footer-grid{grid-template-columns:1fr 1fr}
+ .nav-links{display:none}
+ .menu-toggle{display:block}
+ .hero{min-height:550px;background-position:60% center}
+ .hero-content{padding:80px 0}
+ .products{grid-template-columns:repeat(2,1fr);gap:10px}
+ .product-img{height:220px}
+ .categories{grid-template-columns:1fr 1fr}
+ .category{height:220px}
+ .about{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr 1fr}
 }
-@media(max-width:450px){
-  .logo{font-size:18px}
-  .benefits{grid-template-columns:1fr}
-  .toolbar{align-items:stretch}
-  .search{width:100%}
-  .products{gap:8px}
-  .product-image{height:185px}
-  .product-info{padding:10px}
-  .product-info h3{font-size:12px}
-  .price{font-size:13px}
-  .product-actions button{font-size:10px}
-  .footer-grid{grid-template-columns:1fr}
+@media(max-width:480px){
+ .brand strong{font-size:18px}
+ .brand small{font-size:8px}
+ .nav{min-height:70px}
+ .nav-btn{padding:8px}
+ .hero{min-height:520px}
+ .hero h1{font-size:43px}
+ .benefits{padding:20px 0}
+ .benefit strong{font-size:11px}
+ .benefit small{font-size:9px}
+ .section{padding:60px 0}
+ .section-head h2{font-size:25px}
+ .category{height:165px}
+ .category h3{font-size:17px}
+ .product-img{height:180px}
+ .product-info{padding:10px}
+ .product-info h3{font-size:11px}
+ .product-actions button{font-size:9px}
+ .search{width:100%}
+ .toolbar{align-items:stretch}
+ .footer-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -452,324 +353,296 @@ footer a:hover{color:var(--gold)}
 <body>
 
 <div class="announcement">
-  ✦ مرحباً بكم في BAHII BOUTIQUE ✦
+  BAHII BOUTIQUE — ELEGANCE IN EVERY DETAIL
 </div>
 
 <header>
-  <div class="container nav">
-    <a class="logo" href="#home">BAHII <span>BOUTIQUE</span></a>
-    <nav class="nav-links">
-      <a href="#home">الرئيسية</a>
-      <a href="#categories">الأقسام</a>
-      <a href="#products">المنتجات</a>
-      <a href="#offers">العروض</a>
-      <a href="#contact">اتصل بنا</a>
-    </nav>
-    <div class="nav-actions">
-      <button class="icon-btn" onclick="document.getElementById('products').scrollIntoView()">⌕</button>
-      <button class="icon-btn" onclick="openCart()">🛍 <span id="cart-count">0</span></button>
-    </div>
+ <div class="container nav">
+  <div class="brand">
+   <strong>BAHII BOUTIQUE</strong>
+   <small>ROYAL COLLECTION</small>
   </div>
+  <nav class="nav-links">
+   <a href="#home">الرئيسية</a>
+   <a href="#categories">الأقسام</a>
+   <a href="#products">المجموعة</a>
+   <a href="#about">عن المحل</a>
+   <a href="#contact">تواصل معنا</a>
+  </nav>
+  <div class="nav-buttons">
+   <button class="nav-btn" onclick="document.getElementById('products').scrollIntoView()">⌕</button>
+   <button class="nav-btn" onclick="openCart()">🛍 <span id="count">0</span></button>
+   <button class="nav-btn menu-toggle" onclick="document.getElementById('categories').scrollIntoView()">☰</button>
+  </div>
+ </div>
 </header>
 
 <section class="hero" id="home">
-  <div class="container hero-inner">
-    <div class="hero-content">
-      <div class="small">BAHII BOUTIQUE COLLECTION</div>
-      <h1>أناقتك تبدأ<br><span>من اختيارك</span></h1>
-      <p>اكتشف مجموعتنا من الملابس العصرية والأطقم الرياضية. اختر إطلالتك المفضلة وتسوق بسهولة.</p>
-      <a href="#products" class="primary-btn">اكتشف المنتجات ←</a>
-    </div>
-    <div class="hero-image">
-      <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1000&q=85" alt="ملابس رجالية عصرية">
-    </div>
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">THE ART OF ELEGANCE</div>
+   <h1>الأناقة ليست<br>اختياراً... إنها <span>هوية</span></h1>
+   <p>اكتشف عالم BAHII BOUTIQUE، حيث يلتقي الأسلوب العصري بالتفاصيل الراقية لتصنع إطلالتك الخاصة.</p>
+   <a href="#products" class="gold-btn">اكتشف المجموعة</a>
+   <a href="#categories" class="outline-btn">استكشف الأقسام</a>
   </div>
+ </div>
+ <div class="hero-note">BAHII BOUTIQUE · EST. STYLE</div>
 </section>
 
 <div class="container benefits">
-  <div class="benefit"><strong>✦ منتجات متنوعة</strong><small>اكتشف تشكيلتنا</small></div>
-  <div class="benefit"><strong>✦ طلب سهل</strong><small>عبر WhatsApp</small></div>
-  <div class="benefit"><strong>✦ تواصل مباشر</strong><small>مع فريق المحل</small></div>
+ <div class="benefit">
+  <strong>✦ تشكيلة مميزة</strong>
+  <small>اختيارات عصرية</small>
+ </div>
+ <div class="benefit">
+  <strong>✦ تجربة سهلة</strong>
+  <small>تسوق من هاتفك</small>
+ </div>
+ <div class="benefit">
+  <strong>✦ تواصل مباشر</strong>
+  <small>الطلب عبر WhatsApp</small>
+ </div>
 </div>
 
 <section class="section container" id="categories">
-  <div class="section-title">
-    <span>OUR COLLECTION</span>
-    <h2>تسوق حسب القسم</h2>
-    <p>اكتشف تشكيلتنا المتنوعة</p>
+ <div class="section-head">
+  <span>DISCOVER OUR STYLE</span>
+  <h2>تسوق حسب المجموعة</h2>
+  <p>اكتشف القطع التي تناسب أسلوبك</p>
+  <div class="line"></div>
+ </div>
+ <div class="categories">
+  <div class="category" onclick="filterProducts('sports')">
+   <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=800&q=85" alt="أطقم رياضية">
+   <div class="category-content">
+    <h3>الأطقم الرياضية</h3>
+    <span>DISCOVER MORE</span>
+   </div>
   </div>
-  <div class="categories">
-    <div class="category" onclick="filterProducts('sports')">
-      <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=700&q=80" alt="أطقم رياضية">
-      <div><h3>أطقم رياضية</h3><small>اكتشف المجموعة</small></div>
-    </div>
-    <div class="category" onclick="filterProducts('hoodie')">
-      <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80" alt="هوديز">
-      <div><h3>هوديز</h3><small>اكتشف المجموعة</small></div>
-    </div>
-    <div class="category" onclick="filterProducts('other')">
-      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="ملابس عصرية">
-      <div><h3>ملابس عصرية</h3><small>اكتشف المجموعة</small></div>
-    </div>
+  <div class="category" onclick="filterProducts('hoodie')">
+   <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=85" alt="هوديز">
+   <div class="category-content">
+    <h3>هوديز وسويت شيرت</h3>
+    <span>DISCOVER MORE</span>
+   </div>
   </div>
+  <div class="category" onclick="filterProducts('other')">
+   <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=85" alt="ملابس عصرية">
+   <div class="category-content">
+    <h3>إطلالات عصرية</h3>
+    <span>DISCOVER MORE</span>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section class="section container" id="products">
-  <div class="section-title">
-    <span>NEW COLLECTION</span>
-    <h2>منتجاتنا</h2>
-    <p>اختر ما يناسب ذوقك</p>
+ <div class="section-head">
+  <span>THE COLLECTION</span>
+  <h2>اكتشف منتجاتنا</h2>
+  <p>أناقة التفاصيل تبدأ من هنا</p>
+  <div class="line"></div>
+ </div>
+ <div class="toolbar">
+  <div class="filters">
+   <button class="filter active" onclick="filterProducts('all',this)">الكل</button>
+   <button class="filter" onclick="filterProducts('sports',this)">رياضي</button>
+   <button class="filter" onclick="filterProducts('hoodie',this)">هوديز</button>
+   <button class="filter" onclick="filterProducts('other',this)">أخرى</button>
   </div>
-
-  <div class="toolbar">
-    <div class="filters">
-      <button class="filter active" onclick="filterProducts('all',this)">الكل</button>
-      <button class="filter" onclick="filterProducts('sports',this)">أطقم رياضية</button>
-      <button class="filter" onclick="filterProducts('hoodie',this)">هوديز</button>
-      <button class="filter" onclick="filterProducts('other',this)">أخرى</button>
-    </div>
-    <input class="search" id="search" placeholder="ابحث عن منتج..." oninput="renderProducts()">
-  </div>
-
-  <div class="products" id="product-list"></div>
+  <input class="search" id="search" placeholder="ابحث عن منتج..." oninput="renderProducts()">
+ </div>
+ <div class="products" id="product-list"></div>
 </section>
 
-<section class="promo" id="offers">
-  <div class="container">
-    <div style="color:var(--gold);font-size:12px">BAHII SPECIAL COLLECTION</div>
-    <h2>أناقة مختلفة، أسلوب مميز</h2>
-    <p>اكتشف المنتجات المتوفرة والعروض الجديدة.</p>
-    <a href="#products" class="primary-btn">تسوق الآن</a>
-  </div>
+<section class="editorial">
+ <div class="editorial-content">
+  <div class="eyebrow">A NEW WAY TO DRESS</div>
+  <h2>كن مختلفاً... كن أنت</h2>
+  <p>أسلوب يعبر عن شخصيتك في كل تفصيل.</p>
+  <a href="#products" class="gold-btn">اكتشف المزيد</a>
+ </div>
 </section>
 
-<section class="section container">
-  <div class="about">
-    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="متجر ملابس">
-    <div>
-      <span style="color:var(--gold);font-size:12px">ABOUT US</span>
-      <h2>مرحباً بك في BAHII BOUTIQUE</h2>
-      <p>نقدم لكم مجموعة متنوعة من الملابس العصرية التي تجمع بين الأناقة والراحة. هدفنا مساعدتك في اختيار إطلالتك المفضلة بسهولة.</p>
-      <a href="#contact" class="primary-btn">تواصل معنا</a>
-    </div>
+<section class="section container" id="about">
+ <div class="about">
+  <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=85" alt="متجر أزياء">
+  <div>
+   <div class="about-label">OUR STORY</div>
+   <h2>مرحباً بك في<br><span class="gold">BAHII BOUTIQUE</span></h2>
+   <p>نقدم لكم مجموعة مختارة من الملابس العصرية. نؤمن أن الأناقة ليست مجرد ملابس، بل أسلوب يعبر عن شخصيتك وثقتك بنفسك.</p>
+   <br>
+   <a href="#contact" class="gold-btn">تواصل معنا</a>
   </div>
+ </div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="container">
-    <h2>هل تريد الاستفسار أو الطلب؟</h2>
-    <p>تواصل معنا مباشرة وسنساعدك في اختيار المنتج المناسب.</p>
-    <a href="#" onclick="contactWhatsApp();return false" class="primary-btn">تواصل عبر WhatsApp</a>
-  </div>
+ <div class="eyebrow">WE ARE HERE FOR YOU</div>
+ <h2>هل وجدت ما يناسبك؟</h2>
+ <p>تواصل معنا للاستفسار عن المنتجات والمقاسات والطلبات.</p>
+ <button class="gold-btn" onclick="contactWhatsApp()">تواصل عبر WhatsApp</button>
 </section>
 
 <footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <h3>BAHII BOUTIQUE</h3>
-        <p>أناقتك تبدأ من هنا. اكتشف مجموعتنا من الملابس العصرية.</p>
-      </div>
-      <div>
-        <h3>روابط سريعة</h3>
-        <a href="#home">الرئيسية</a>
-        <a href="#products">المنتجات</a>
-        <a href="#offers">العروض</a>
-      </div>
-      <div>
-        <h3>تواصل معنا</h3>
-        <a href="#" onclick="contactWhatsApp();return false">WhatsApp</a>
-        <a href="https://www.instagram.com/bahii_boutique/" target="_blank">Instagram</a>
-        <p>المسعدية - ولاية المسيلة</p>
-      </div>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <div class="brand" style="text-align:right">
+     <strong>BAHII BOUTIQUE</strong>
+     <small>ROYAL COLLECTION</small>
     </div>
-    <div class="copyright">© 2026 BAHII BOUTIQUE. جميع الحقوق محفوظة.</div>
+    <p style="margin-top:17px">الأناقة في كل تفصيل. اكتشف مجموعتنا واختَر أسلوبك الخاص.</p>
+   </div>
+   <div>
+    <h3>روابط سريعة</h3>
+    <a href="#home">الرئيسية</a>
+    <a href="#categories">الأقسام</a>
+    <a href="#products">المنتجات</a>
+   </div>
+   <div>
+    <h3>تواصل معنا</h3>
+    <a href="#" onclick="contactWhatsApp();return false">WhatsApp</a>
+    <a href="https://www.instagram.com/bahii_boutique/" target="_blank">Instagram</a>
+    <p>المسعدية - ولاية المسيلة</p>
+   </div>
   </div>
+  <div class="copyright">
+   © 2026 BAHII BOUTIQUE — ALL RIGHTS RESERVED
+  </div>
+ </div>
 </footer>
 
-<!-- Cart -->
 <div class="overlay" id="overlay" onclick="closeCart()"></div>
-<aside class="cart-panel" id="cart">
-  <div class="cart-head">
-    <h3>سلة المشتريات</h3>
-    <button class="close" onclick="closeCart()">×</button>
-  </div>
-  <div id="cart-items"></div>
-  <div class="cart-total">
-    <span>المجموع</span>
-    <span id="cart-total">0 دج</span>
-  </div>
-  <button class="checkout" onclick="checkout()">إتمام الطلب عبر WhatsApp</button>
+<aside class="cart" id="cart">
+ <div class="cart-head">
+  <h3>سلة المشتريات</h3>
+  <button class="close" onclick="closeCart()">×</button>
+ </div>
+ <div id="cart-items"></div>
+ <div class="cart-total">
+  <span>المجموع</span>
+  <span id="total">0 دج</span>
+ </div>
+ <button class="checkout" onclick="checkout()">إرسال الطلب عبر WhatsApp</button>
 </aside>
 
-<!-- Product Modal -->
 <div class="modal" id="modal">
-  <div class="modal-box">
-    <button class="close" onclick="closeModal()">×</button>
-    <img id="modal-image" src="" alt="المنتج">
-    <h3 id="modal-name"></h3>
-    <p id="modal-price"></p>
-    <label>اختر المقاس</label>
-    <select id="modal-size">
-      <option value="S">S</option>
-      <option value="M">M</option>
-      <option value="L">L</option>
-      <option value="XL">XL</option>
-      <option value="XXL">XXL</option>
-    </select>
-    <label>الكمية</label>
-    <input type="number" id="modal-qty" min="1" max="10" value="1">
-    <button class="primary-btn" onclick="addToCart()">أضف إلى السلة</button>
-  </div>
+ <div class="modal-box">
+  <button class="close" onclick="closeModal()">×</button>
+  <img id="modal-img" src="" alt="المنتج">
+  <h3 id="modal-name"></h3>
+  <p id="modal-price"></p>
+  <label>اختر المقاس</label>
+  <select id="size">
+   <option>S</option><option>M</option><option>L</option>
+   <option>XL</option><option>XXL</option>
+  </select>
+  <label>الكمية</label>
+  <input type="number" id="quantity" min="1" max="10" value="1">
+  <button class="gold-btn" onclick="addToCart()">إضافة إلى السلة</button>
+ </div>
 </div>
 
 <script>
-// ضع رقم WhatsApp الحقيقي لصاحب المحل هنا.
-// اكتب الرقم الدولي دون + أو مسافات، بعد موافقة صاحب المحل.
+/* إعدادات المحل */
 const WHATSAPP_NUMBER = "213XXXXXXXXX";
 
-// هذه منتجات وأسعار تجريبية فقط.
-// استبدلها بالمنتجات والأسعار الحقيقية بعد موافقة صاحب المحل.
-const products = [
- {
-  id:1,name:"طقم رياضي أسود",category:"sports",
-  price:3900,old:4500,tag:"عرض",
-  image:"https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=700&q=80"
- },
- {
-  id:2,name:"هودي رمادي",category:"hoodie",
-  price:3900,old:4500,tag:"الأكثر طلباً",
-  image:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80"
- },
- {
-  id:3,name:"طقم رياضي عصري",category:"sports",
-  price:4800,old:5200,tag:"جديد",
-  image:"https://images.unsplash.com/photo-1506629905607-d9a4c8b1e5e4?auto=format&fit=crop&w=700&q=80"
- },
- {
-  id:4,name:"هودي أبيض",category:"hoodie",
-  price:4200,old:0,tag:"",
-  image:"https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=700&q=80"
- },
- {
-  id:5,name:"سترة كاجوال",category:"other",
-  price:3900,old:0,tag:"",
-  image:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80"
- },
- {
-  id:6,name:"طقم رياضي مميز",category:"sports",
-  price:4800,old:0,tag:"جديد",
-  image:"https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80"
- },
- {
-  id:7,name:"سويت شيرت",category:"hoodie",
-  price:3900,old:0,tag:"",
-  image:"https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=700&q=80"
- },
- {
-  id:8,name:"ملابس كاجوال",category:"other",
-  price:4200,old:0,tag:"",
-  image:"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80"
- }
+/* منتجات تجريبية: استبدلها بصور وأسعار المحل الحقيقية */
+const products=[
+ {id:1,name:"طقم رياضي أسود",category:"sports",price:3900,tag:"NEW",
+ image:"https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=700&q=85"},
+ {id:2,name:"هودي رمادي",category:"hoodie",price:3900,tag:"POPULAR",
+ image:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=85"},
+ {id:3,name:"طقم رياضي عصري",category:"sports",price:4800,tag:"NEW",
+ image:"https://images.unsplash.com/photo-1506629905607-d9a4c8b1e5e4?auto=format&fit=crop&w=700&q=85"},
+ {id:4,name:"هودي أبيض",category:"hoodie",price:4200,tag:"",
+ image:"https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=700&q=85"},
+ {id:5,name:"سترة كاجوال",category:"other",price:3900,tag:"",
+ image:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85"},
+ {id:6,name:"طقم رياضي مميز",category:"sports",price:4800,tag:"NEW",
+ image:"https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=85"},
+ {id:7,name:"سويت شيرت",category:"hoodie",price:3900,tag:"",
+ image:"https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=700&q=85"},
+ {id:8,name:"إطلالة عصرية",category:"other",price:4200,tag:"",
+ image:"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85"}
 ];
 
-let currentFilter="all";
-let selectedProduct=null;
+let filter="all";
+let selected=null;
 let cart=[];
 
 function renderProducts(){
- const search=document.getElementById("search").value.toLowerCase();
- const list=document.getElementById("product-list");
- const filtered=products.filter(p=>
-  (currentFilter==="all" || p.category===currentFilter) &&
-  p.name.toLowerCase().includes(search)
+ const query=document.getElementById("search").value.toLowerCase();
+ const list=products.filter(p=>
+  (filter==="all"||p.category===filter)&&
+  p.name.toLowerCase().includes(query)
  );
- list.innerHTML=filtered.map(p=>`
- <article class="product">
-  <div class="product-image">
-   <img src="${p.image}" alt="${p.name}" loading="lazy">
-   ${p.tag?`<span class="tag">${p.tag}</span>`:""}
-  </div>
-  <div class="product-info">
-   <h3>${p.name}</h3>
-   <p>BAHII BOUTIQUE COLLECTION</p>
-   <span class="price">${p.price.toLocaleString("en-US")} دج</span>
-   <div class="product-actions">
-    <button onclick="showProduct(${p.id})">اطلب الآن</button>
-    <button onclick="quickAdd(${p.id})">+ السلة</button>
+ document.getElementById("product-list").innerHTML=list.map(p=>`
+  <article class="product">
+   <div class="product-img">
+    <img src="${p.image}" alt="${p.name}" loading="lazy">
+    ${p.tag?`<span class="tag">${p.tag}</span>`:""}
    </div>
-  </div>
- </article>
- `).join("");
- if(!filtered.length)list.innerHTML="<p>لا توجد منتجات مطابقة.</p>";
+   <div class="product-info">
+    <h3>${p.name}</h3>
+    <p>BAHII BOUTIQUE COLLECTION</p>
+    <span class="price">${p.price.toLocaleString("en-US")} دج</span>
+    <div class="product-actions">
+     <button onclick="showProduct(${p.id})">تفاصيل المنتج</button>
+     <button onclick="quickAdd(${p.id})">+ السلة</button>
+    </div>
+   </div>
+  </article>
+ `).join("")||"<p>لا توجد منتجات.</p>";
 }
 
 function filterProducts(category,button){
- currentFilter=category;
+ filter=category;
  document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
  if(button)button.classList.add("active");
- else {
-  const matching=[...document.querySelectorAll(".filter")].find(b=>
-   (category==="all" && b.textContent==="الكل") ||
-   (category==="sports" && b.textContent==="أطقم رياضية") ||
-   (category==="hoodie" && b.textContent==="هوديز") ||
-   (category==="other" && b.textContent==="أخرى")
-  );
-  if(matching)matching.classList.add("active");
- }
  document.getElementById("products").scrollIntoView();
  renderProducts();
 }
 
 function showProduct(id){
- selectedProduct=products.find(p=>p.id===id);
- document.getElementById("modal-image").src=selectedProduct.image;
- document.getElementById("modal-name").textContent=selectedProduct.name;
- document.getElementById("modal-price").textContent=selectedProduct.price.toLocaleString("en-US")+" دج";
- document.getElementById("modal-qty").value=1;
+ selected=products.find(p=>p.id===id);
+ document.getElementById("modal-img").src=selected.image;
+ document.getElementById("modal-name").textContent=selected.name;
+ document.getElementById("modal-price").textContent=selected.price.toLocaleString("en-US")+" دج";
+ document.getElementById("quantity").value=1;
  document.getElementById("modal").classList.add("show");
 }
-
-function closeModal(){
- document.getElementById("modal").classList.remove("show");
-}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
 
 function addToCart(){
- const size=document.getElementById("modal-size").value;
- const qty=Math.max(1,Math.min(10,Number(document.getElementById("modal-qty").value)||1));
- cart.push({...selectedProduct,size,qty});
- updateCart();
- closeModal();
- openCart();
+ const size=document.getElementById("size").value;
+ const qty=Math.max(1,Math.min(10,Number(document.getElementById("quantity").value)||1));
+ const existing=cart.find(p=>p.id===selected.id&&p.size===size);
+ if(existing)existing.qty+=qty;
+ else cart.push({...selected,size,qty});
+ updateCart();closeModal();openCart();
 }
-
-function quickAdd(id){
- selectedProduct=products.find(p=>p.id===id);
- addToCart();
-}
+function quickAdd(id){showProduct(id)}
 
 function updateCart(){
- document.getElementById("cart-count").textContent=cart.reduce((s,p)=>s+p.qty,0);
+ document.getElementById("count").textContent=cart.reduce((s,p)=>s+p.qty,0);
  document.getElementById("cart-items").innerHTML=cart.map((p,i)=>`
- <div class="cart-item">
-  <img src="${p.image}" alt="${p.name}">
-  <div style="flex:1">
-   <h4>${p.name}</h4>
-   <p>المقاس: ${p.size||"M"} | الكمية: ${p.qty}</p>
-   <p>${(p.price*p.qty).toLocaleString("en-US")} دج</p>
-   <button onclick="removeItem(${i})" style="border:0;background:none;color:#b33;font-size:11px">حذف</button>
+  <div class="cart-item">
+   <img src="${p.image}" alt="${p.name}">
+   <div style="flex:1">
+    <h4>${p.name}</h4>
+    <p>المقاس: ${p.size} | الكمية: ${p.qty}</p>
+    <p>${(p.price*p.qty).toLocaleString("en-US")} دج</p>
+    <button class="remove" onclick="removeItem(${i})">حذف المنتج</button>
+   </div>
   </div>
- </div>
- `).join("") || "<p style='padding:25px 0;color:#777'>السلة فارغة حالياً.</p>";
+ `).join("")||"<p style='padding:25px 0;color:#999'>سلة المشتريات فارغة.</p>";
  const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
- document.getElementById("cart-total").textContent=total.toLocaleString("en-US")+" دج";
+ document.getElementById("total").textContent=total.toLocaleString("en-US")+" دج";
 }
-
-function removeItem(i){
- cart.splice(i,1);
- updateCart();
-}
-
+function removeItem(i){cart.splice(i,1);updateCart()}
 function openCart(){
  document.getElementById("cart").classList.add("open");
  document.getElementById("overlay").classList.add("show");
@@ -779,38 +652,25 @@ function closeCart(){
  document.getElementById("overlay").classList.remove("show");
 }
 
-function validNumber(){
- return /^213\d{9}$/.test(WHATSAPP_NUMBER);
-}
+function validNumber(){return /^213\d{9}$/.test(WHATSAPP_NUMBER)}
 
 function contactWhatsApp(){
- if(!validNumber()){
-  alert("رقم WhatsApp لم يُضف بعد. يرجى إعداد رقم المحل أولاً.");
-  return;
- }
+ if(!validNumber()){alert("يرجى إعداد رقم WhatsApp الحقيقي للمحل أولاً.");return}
  window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent("السلام عليكم، أريد الاستفسار عن منتجات BAHII BOUTIQUE."),"_blank");
 }
-
 function checkout(){
- if(!cart.length){
-  alert("سلة المشتريات فارغة.");
-  return;
- }
- if(!validNumber()){
-  alert("رقم WhatsApp لم يُضف بعد. يرجى إعداد رقم المحل أولاً.");
-  return;
- }
- let message="السلام عليكم، أريد طلب المنتجات التالية من BAHII BOUTIQUE:\n\n";
+ if(!cart.length){alert("السلة فارغة.");return}
+ if(!validNumber()){alert("يرجى إعداد رقم WhatsApp الحقيقي للمحل أولاً.");return}
+ let msg="السلام عليكم، أريد طلب المنتجات التالية:\n\n";
  cart.forEach((p,i)=>{
-  message+=(i+1)+"- "+p.name+"\nالمقاس: "+p.size+"\nالكمية: "+p.qty+"\nالسعر: "+(p.price*p.qty)+" دج\n\n";
+  msg+=(i+1)+"- "+p.name+"\nالمقاس: "+p.size+"\nالكمية: "+p.qty+"\nالسعر: "+p.price*p.qty+" دج\n\n";
  });
- message+="المجموع: "+cart.reduce((s,p)=>s+p.price*p.qty,0)+" دج\n\nأرجو تأكيد الطلب.";
- window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+ msg+="المجموع: "+cart.reduce((s,p)=>s+p.price*p.qty,0)+" دج";
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
 }
 
 renderProducts();
 updateCart();
 </script>
-
 </body>
 </html>
